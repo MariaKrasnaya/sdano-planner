@@ -2,6 +2,8 @@
 
 [Открыть планер](https://mariakrasnaya.github.io/sdano-planner/) · [Проверки и публикации](https://github.com/MariaKrasnaya/sdano-planner/actions)
 
+[Требования](PRD.md) · [Дизайн](DESIGN.md) · [Референс](reference.jpg) · [Что изменилось и как проверить](SUBMISSION.md)
+
 Учебные дедлайны на неделю. Гостевой режим открывается сразу с четырьмя примерами. Вход для проверки не нужен.
 
 ## Проверка за минуту
